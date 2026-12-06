@@ -1,0 +1,8 @@
+objective,key_result,owner,target,actual,unit
+Grow marketplace reliability,On-time service rate,Ops Lead,95,93,percent
+Grow marketplace reliability,Repeat booking rate,Growth Lead,38,35,percent
+Grow marketplace reliability,Cost per completed order,Finance Partner,210,226,INR (lower is better)
+Launch two new city clusters,Cities live,City Ops,2,1,count
+Launch two new city clusters,Partners onboarded,City Ops,400,410,count
+Make AI part of daily work,Teams using the AI assistant weekly,Chief of Staff,10,6,count
+Make AI part of daily work,Hours saved per week (self-reported),Chief of Staff,60,52,hours
